@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AR Viewer</title>
+  <style>
+    :root{ --accent:#40cbcb; }
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#fff;}
+    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px;}
+    .grid{width:min(900px,100%);display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+    .card{border:1px solid #eee;border-radius:18px;padding:18px;box-shadow:0 10px 25px rgba(0,0,0,.06)}
+    .title{font-size:18px;font-weight:700;margin:0 0 8px}
+    .muted{color:#666;margin:0 0 14px;line-height:1.4}
+    a.btn{display:inline-block;text-decoration:none;background:var(--accent);color:#fff;padding:12px 14px;border-radius:14px;font-weight:700}
+    a.link{display:inline-block;margin-top:10px;color:#111}
+    .small{font-size:13px;color:#666;margin-top:14px;line-height:1.4}
+  </style>
+</head>
+<body>
+      <div class="card">
+        <p class="title">Terrain (fixed scale/pivot + optimized)</p>
+        <p class="muted">AR me bhaag/gayab aur auto-big issue fix. Android loading bhi lightweight textures ki wajah se better.</p>
+        <a class="btn" href="terrain.html">Open Terrain Viewer</a>
+        <br />
+        <a class="link" href="ar.html"><b>Direct: Open Terrain in AR</b></a>
+      </div>
+
+      <div class="small">
+        Note: WhatsApp/Instagram in-app browser kabhi-kabhi AR block karta hai. Agar issue aaye to “Open in Safari/Chrome” karke try karo.
+      </div>
+    </div>
+  </div>
+</body>
+</html>
